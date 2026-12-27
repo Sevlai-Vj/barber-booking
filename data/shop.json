@@ -1,0 +1,96 @@
+{
+  "closedDates": ["01-01", "05-01", "12-25", "12-26"],
+  "barbers": [
+    {
+      "id": "ines",
+      "name": "Ines",
+      "cut": "curls",
+      "beard": "none",
+      "hours": {
+        "2": ["09:00", "18:00"],
+        "3": ["09:00", "18:00"],
+        "4": ["09:00", "18:00"],
+        "5": ["11:00", "20:00"],
+        "6": ["09:00", "15:00"]
+      },
+      "break": ["13:00", "13:45"]
+    },
+    {
+      "id": "otto",
+      "name": "Otto",
+      "cut": "buzz",
+      "beard": "full",
+      "hours": {
+        "2": ["10:00", "18:30"],
+        "3": ["10:00", "18:30"],
+        "5": ["10:00", "18:30"],
+        "6": ["09:00", "15:00"]
+      },
+      "break": ["12:30", "13:00"]
+    },
+    {
+      "id": "kofi",
+      "name": "Kofi",
+      "cut": "quiff",
+      "beard": "goatee",
+      "hours": {
+        "3": ["12:00", "20:00"],
+        "4": ["12:00", "20:00"],
+        "5": ["12:00", "20:00"],
+        "6": ["10:00", "16:00"]
+      },
+      "break": ["15:30", "16:00"]
+    }
+  ],
+  "cuts": [
+    { "id": "buzz", "name": "Buzz", "minutes": 30, "price": 22 },
+    { "id": "part", "name": "Side part", "minutes": 45, "price": 32 },
+    { "id": "quiff", "name": "Quiff", "minutes": 45, "price": 35 },
+    { "id": "curls", "name": "Curls", "minutes": 60, "price": 41 }
+  ],
+  "beards": [
+    { "id": "none", "name": "No beard", "minutes": 0, "price": 0 },
+    { "id": "tache", "name": "Moustache", "minutes": 15, "price": 9 },
+    { "id": "goatee", "name": "Goatee", "minutes": 15, "price": 12 },
+    { "id": "full", "name": "Full beard", "minutes": 30, "price": 18 }
+  ],
+  "customers": [
+    { "name": "Jonas Feld", "cut": "part", "beard": "none" },
+    { "name": "Sami Aydin", "cut": "quiff", "beard": "tache" },
+    { "name": "Leo Brandt", "cut": "buzz", "beard": "full" },
+    { "name": "Mats Olsen", "cut": "curls", "beard": "none" },
+    { "name": "Pavel Novak", "cut": "buzz", "beard": "none" },
+    { "name": "Tom Weber", "cut": "part", "beard": "goatee" },
+    { "name": "Rui Costa", "cut": "curls", "beard": "full" },
+    { "name": "Emil Roth", "cut": "quiff", "beard": "none" },
+    { "name": "Noah Lang", "cut": "part", "beard": "tache" },
+    { "name": "Karl Lindner", "cut": "buzz", "beard": "full" },
+    { "name": "Ben Adler", "cut": "part", "beard": "none" },
+    { "name": "Milo Greco", "cut": "curls", "beard": "goatee" },
+    { "name": "Nils Berg", "cut": "quiff", "beard": "goatee" },
+    { "name": "Ali Demir", "cut": "buzz", "beard": "none" },
+    { "name": "Hugo Klein", "cut": "part", "beard": "full" },
+    { "name": "Dan Mensah", "cut": "buzz", "beard": "goatee" },
+    { "name": "Theo Vogt", "cut": "curls", "beard": "none" },
+    { "name": "Ivo Marin", "cut": "quiff", "beard": "full" },
+    { "name": "Finn Moser", "cut": "part", "beard": "none" },
+    { "name": "Luca Winter", "cut": "curls", "beard": "tache" },
+    { "name": "Oskar Pohl", "cut": "buzz", "beard": "tache" },
+    { "name": "Marco Ferri", "cut": "quiff", "beard": "none" },
+    { "name": "Anton Kaya", "cut": "part", "beard": "full" },
+    { "name": "Jan de Wit", "cut": "curls", "beard": "none" },
+    { "name": "Felix Huber", "cut": "buzz", "beard": "none" },
+    { "name": "Samuel Osei", "cut": "quiff", "beard": "goatee" },
+    { "name": "Peter Halloran", "cut": "part", "beard": "tache" },
+    { "name": "Davide Conti", "cut": "curls", "beard": "full" },
+    { "name": "Lukas Steiner", "cut": "quiff", "beard": "none" },
+    { "name": "Omar Haddad", "cut": "buzz", "beard": "full" },
+    { "name": "Elias Kern", "cut": "part", "beard": "none" },
+    { "name": "Matteo Ricci", "cut": "quiff", "beard": "tache" },
+    { "name": "Yusuf Polat", "cut": "curls", "beard": "goatee" },
+    { "name": "Henrik Dahl", "cut": "buzz", "beard": "none" },
+    { "name": "Paul Gruber", "cut": "part", "beard": "goatee" },
+    { "name": "Adam Nowak", "cut": "quiff", "beard": "full" }
+  ],
+  "gaps": [0, 30, 90, 0, 30, 120, 0, 45, 0, 90, 30]
+}
